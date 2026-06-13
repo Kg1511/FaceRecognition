@@ -1,0 +1,620 @@
+{
+  "scenario1_single_img_single_person": {
+    "images": [
+      {
+        "image_label": "s1_img1",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.28,
+          "detections": [
+            {
+              "box": [
+                25,
+                39,
+                238,
+                332
+              ],
+              "confidence": 0.9972810745239258
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 2.1242,
+          "detections": [
+            {
+              "box": [
+                28,
+                37,
+                240,
+                329
+              ],
+              "confidence": 0.8646405935287476
+            }
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "mtcnn_total_faces": 1,
+      "mtcnn_total_time": 0.28,
+      "retinaface_total_faces": 1,
+      "retinaface_total_time": 2.1242
+    }
+  },
+  "scenario2_single_img_multi_person": {
+    "images": [
+      {
+        "image_label": "composite_5_faces",
+        "shape": [
+          336,
+          1380,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 5,
+          "time_sec": 0.5497,
+          "detections": [
+            {
+              "box": [
+                583,
+                53,
+                795,
+                326
+              ],
+              "confidence": 0.9999659061431885
+            },
+            {
+              "box": [
+                1112,
+                69,
+                1313,
+                316
+              ],
+              "confidence": 0.9989504218101501
+            },
+            {
+              "box": [
+                846,
+                55,
+                1067,
+                335
+              ],
+              "confidence": 0.9982890486717224
+            },
+            {
+              "box": [
+                311,
+                53,
+                521,
+                309
+              ],
+              "confidence": 0.9979767203330994
+            },
+            {
+              "box": [
+                20,
+                41,
+                231,
+                322
+              ],
+              "confidence": 0.9978572726249695
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 5,
+          "time_sec": 11.5313,
+          "detections": [
+            {
+              "box": [
+                30,
+                30,
+                239,
+                328
+              ],
+              "confidence": 0.8538594245910645
+            },
+            {
+              "box": [
+                583,
+                51,
+                797,
+                329
+              ],
+              "confidence": 0.8170977830886841
+            },
+            {
+              "box": [
+                847,
+                45,
+                1064,
+                331
+              ],
+              "confidence": 0.816846489906311
+            },
+            {
+              "box": [
+                318,
+                45,
+                512,
+                320
+              ],
+              "confidence": 0.7824411392211914
+            },
+            {
+              "box": [
+                1115,
+                57,
+                1329,
+                325
+              ],
+              "confidence": 0.7523114681243896
+            }
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "mtcnn_total_faces": 5,
+      "mtcnn_total_time": 0.5497,
+      "retinaface_total_faces": 5,
+      "retinaface_total_time": 11.5313
+    }
+  },
+  "scenario3_multi_img_single_person": {
+    "images": [
+      {
+        "image_label": "s1_img1",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.2257,
+          "detections": [
+            {
+              "box": [
+                25,
+                39,
+                238,
+                332
+              ],
+              "confidence": 0.9972810745239258
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 2.6683,
+          "detections": [
+            {
+              "box": [
+                28,
+                37,
+                240,
+                329
+              ],
+              "confidence": 0.8646405935287476
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "s1_img2",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.2148,
+          "detections": [
+            {
+              "box": [
+                1,
+                0,
+                259,
+                335
+              ],
+              "confidence": 0.9990554451942444
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 2.7059,
+          "detections": [
+            {
+              "box": [
+                8,
+                13,
+                268,
+                336
+              ],
+              "confidence": 0.849267840385437
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "s1_img3",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.337,
+          "detections": [
+            {
+              "box": [
+                20,
+                13,
+                241,
+                332
+              ],
+              "confidence": 0.99517422914505
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 3.1945,
+          "detections": [
+            {
+              "box": [
+                20,
+                21,
+                240,
+                330
+              ],
+              "confidence": 0.886523425579071
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "s1_img4",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.2464,
+          "detections": [
+            {
+              "box": [
+                9,
+                0,
+                262,
+                335
+              ],
+              "confidence": 0.9995587468147278
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 2.3672,
+          "detections": [
+            {
+              "box": [
+                2,
+                10,
+                266,
+                331
+              ],
+              "confidence": 0.8806840181350708
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "s1_img5",
+        "shape": [
+          336,
+          276,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 1,
+          "time_sec": 0.4395,
+          "detections": [
+            {
+              "box": [
+                16,
+                8,
+                257,
+                335
+              ],
+              "confidence": 0.9999949932098389
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 1,
+          "time_sec": 2.4296,
+          "detections": [
+            {
+              "box": [
+                9,
+                10,
+                269,
+                331
+              ],
+              "confidence": 0.856972873210907
+            }
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "mtcnn_total_faces": 5,
+      "mtcnn_total_time": 1.4634,
+      "retinaface_total_faces": 5,
+      "retinaface_total_time": 13.3655
+    }
+  },
+  "scenario4_multi_img_multi_person": {
+    "images": [
+      {
+        "image_label": "composite_group1_3faces",
+        "shape": [
+          336,
+          828,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 3,
+          "time_sec": 0.5195,
+          "detections": [
+            {
+              "box": [
+                583,
+                58,
+                793,
+                324
+              ],
+              "confidence": 0.9999847412109375
+            },
+            {
+              "box": [
+                20,
+                41,
+                232,
+                325
+              ],
+              "confidence": 0.9978662133216858
+            },
+            {
+              "box": [
+                315,
+                61,
+                517,
+                309
+              ],
+              "confidence": 0.9963390827178955
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 3,
+          "time_sec": 6.6659,
+          "detections": [
+            {
+              "box": [
+                29,
+                34,
+                240,
+                329
+              ],
+              "confidence": 0.8746114373207092
+            },
+            {
+              "box": [
+                582,
+                53,
+                798,
+                330
+              ],
+              "confidence": 0.8611941337585449
+            },
+            {
+              "box": [
+                320,
+                45,
+                515,
+                322
+              ],
+              "confidence": 0.8431440591812134
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "composite_group2_3faces",
+        "shape": [
+          336,
+          828,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 3,
+          "time_sec": 0.1905,
+          "detections": [
+            {
+              "box": [
+                19,
+                58,
+                235,
+                334
+              ],
+              "confidence": 0.9999111890792847
+            },
+            {
+              "box": [
+                601,
+                85,
+                797,
+                319
+              ],
+              "confidence": 0.9998706579208374
+            },
+            {
+              "box": [
+                278,
+                69,
+                484,
+                319
+              ],
+              "confidence": 0.9997904896736145
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 3,
+          "time_sec": 6.2873,
+          "detections": [
+            {
+              "box": [
+                286,
+                58,
+                498,
+                326
+              ],
+              "confidence": 0.8908658027648926
+            },
+            {
+              "box": [
+                20,
+                51,
+                236,
+                331
+              ],
+              "confidence": 0.8780406713485718
+            },
+            {
+              "box": [
+                596,
+                74,
+                802,
+                323
+              ],
+              "confidence": 0.8158503770828247
+            }
+          ]
+        }
+      },
+      {
+        "image_label": "composite_group3_4faces",
+        "shape": [
+          336,
+          1104,
+          3
+        ],
+        "mtcnn": {
+          "faces_found": 4,
+          "time_sec": 0.2541,
+          "detections": [
+            {
+              "box": [
+                586,
+                81,
+                795,
+                335
+              ],
+              "confidence": 0.9999277591705322
+            },
+            {
+              "box": [
+                301,
+                28,
+                523,
+                329
+              ],
+              "confidence": 0.9995512366294861
+            },
+            {
+              "box": [
+                46,
+                78,
+                233,
+                297
+              ],
+              "confidence": 0.9993239641189575
+            },
+            {
+              "box": [
+                857,
+                87,
+                1049,
+                335
+              ],
+              "confidence": 0.9938986301422119
+            }
+          ]
+        },
+        "retinaface": {
+          "faces_found": 4,
+          "time_sec": 8.6589,
+          "detections": [
+            {
+              "box": [
+                592,
+                63,
+                805,
+                332
+              ],
+              "confidence": 0.8867714405059814
+            },
+            {
+              "box": [
+                857,
+                83,
+                1054,
+                336
+              ],
+              "confidence": 0.8552272915840149
+            },
+            {
+              "box": [
+                44,
+                76,
+                244,
+                314
+              ],
+              "confidence": 0.837347149848938
+            },
+            {
+              "box": [
+                298,
+                33,
+                526,
+                327
+              ],
+              "confidence": 0.8345935344696045
+            }
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "mtcnn_total_faces": 10,
+      "mtcnn_total_time": 0.964,
+      "retinaface_total_faces": 10,
+      "retinaface_total_time": 21.6121
+    }
+  }
+}

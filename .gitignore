@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Archives
+*.zip
+*.tar.gz
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Note: The Dataset/ and experiment_results/ are not ignored by default 
+# so the outputs and data can be tracked if desired, but you may want 
+# to uncomment the lines below if they are too large.
+# Dataset/
+# experiment_results/
